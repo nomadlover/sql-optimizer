@@ -1,5 +1,5 @@
 flask
 flask-cors
-groq-generativeai
+groq
 python-dotenv
 gunicorn
