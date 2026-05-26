@@ -1,6 +1,6 @@
 // LOCAL testing → http://localhost:5000
 // After Render deploy → change this to ur Render URL
-const BACKEND_URL = "http://localhost:5000";
+const BACKEND_URL = "https://sql-optimizer-85u2.onrender.com";
 
 let optimizedSQL = "";
 
